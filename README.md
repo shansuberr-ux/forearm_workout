@@ -32,13 +32,13 @@ The resistance band connects between the two assemblies, loading the wrist joint
 
 ## Gallery
 
-| CAD — Both Sub-Assemblies | CAD — Brace Open (clamshell) |
-|---|---|
-| ![Both](images/Screenshot%202026-05-02%20013801.png) | ![Brace open](images/Screenshot%202026-05-02%20013834.png) |
+| CAD — Visualisation |
+|---|
+| ![Assembly](https://github.com/shansuberr-ux/forearm_workout/blob/main/graphic.png)
 
-| Prototype — In Use (wrist extension) | Prototype — In Use (full view) |
-|---|---|
-| ![In use 1](images/WhatsApp%20Image%202026-05-02%20at%2018.48.06.jpeg) | ![In use 2](images/WhatsApp%20Image%202026-05-02%20at%2018.48.08%20(2).jpeg) |
+| Prototype — In Use (wrist extension)|
+|---|
+| ![In use 1](https://github.com/shansuberr-ux/forearm_workout/blob/main/graphic.png)
 
 ---
 
