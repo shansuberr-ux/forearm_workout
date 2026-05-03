@@ -22,12 +22,11 @@ A 3D-printed wrist and forearm resistance training device that uses resistance b
 
 The device consists of two main parts working together:
 
-**Forearm Brace** — A clamshell housing that straps to the forearm. The split-body design (visible in CAD) allows it to be sized and secured to the arm. Internal pivot pins at the base allow the brace to articulate relative to the hand unit.
+**Forearm Brace** — A clamshell housing that straps to the forearm. 
 
 **Hand Grip Roller** — A compact C-frame with a textured cylindrical grip roller at the top and a resistance band anchor at the bottom. The user grips the roller and performs wrist flexion/extension against the band resistance. The C-frame structural ribs keep the unit stiff under load while minimising weight.
 
-The resistance band connects between the two assemblies, loading the wrist joint through its natural range of motion.
-
+The resistance band connects between the two assemblies, loading the wrist joint through its natural range of motion. Resistance bands can be changed according to the level of preferred stiffness.
 ---
 
 ## Gallery
