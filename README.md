@@ -38,7 +38,7 @@ The resistance band connects between the two assemblies, loading the wrist joint
 
 | Prototype — In Use (wrist extension)|
 |---|
-| ![In use 1](https://github.com/shansuberr-ux/forearm_workout/blob/main/graphic.png)
+| ![In use 1](https://github.com/shansuberr-ux/forearm_workout/blob/main/physical.jpeg)
 
 ---
 
